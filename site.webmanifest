@@ -1,7 +1,7 @@
 {
   "name": "Aware",
   "short_name": "Aware",
-  "description": "Alerts you when a mapped Flock or ALPR camera is nearby.",
+  "description": "Know when a mapped Flock or ALPR camera is nearby.",
   "start_url": ".",
   "display": "browser",
   "background_color": "#000000",

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Aware — You have the right to know</title>
-  <meta name="description" content="Aware alerts you when a mapped Flock or ALPR camera is nearby.">
+  <meta name="description" content="Know when a mapped Flock or ALPR camera is nearby.">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://hurricanevalley.co/">
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="Aware">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Aware — You have the right to know">
-  <meta property="og:description" content="Aware alerts you when a mapped Flock or ALPR camera is nearby.">
+  <meta property="og:description" content="Know when a mapped Flock or ALPR camera is nearby.">
   <meta property="og:url" content="https://hurricanevalley.co/">
   <meta property="og:image" content="https://carey-gif.github.io/hurricanevalley/images/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -23,7 +23,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Aware — You have the right to know">
-  <meta name="twitter:description" content="Aware alerts you when a mapped Flock or ALPR camera is nearby.">
+  <meta name="twitter:description" content="Know when a mapped Flock or ALPR camera is nearby.">
   <meta name="twitter:image" content="https://carey-gif.github.io/hurricanevalley/images/og-image.png">
   <meta name="twitter:image:alt" content="AWARE, a glowing yellow dragon eye, and the line You have the right to know">
 
@@ -96,9 +96,10 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      flex: 1 1 210px;
+      flex: 0 1 auto;
+      min-width: min(100%, 280px);
       min-height: 52px;
-      padding: 14px 18px;
+      padding: 14px 28px;
       white-space: nowrap;
       border-radius: 12px;
       border: 1px solid var(--line);
@@ -141,8 +142,8 @@
     @media (max-width: 640px) {
       .page { gap: 16px; padding-left: 16px; padding-right: 16px; }
       .hero { max-height: min(58vh, 640px); }
-      .actions { flex-direction: column; }
-      .btn { flex: 1 1 auto; width: 100%; }
+      .actions { flex-direction: column; align-items: center; }
+      .btn { width: min(100%, 360px); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -160,10 +161,8 @@
       alt="AWARE, a glowing yellow dragon eye, and the line You have the right to know"
     >
     <p class="tagline">Know when a mapped Flock or ALPR camera is nearby.</p>
-    <nav class="actions" aria-label="Get Aware">
-      <a class="btn btn-primary" href="https://github.com/carey-gif/Aware/releases/download/apk-latest/aware-debug.apk">Get the Android app</a>
-      <a class="btn" href="https://carey-gif.github.io/Aware/">Open the web app</a>
-      <a class="btn" href="https://deflock.org/report" rel="noopener noreferrer" target="_blank">Report a camera</a>
+    <nav class="actions" aria-label="Report a camera">
+      <a class="btn btn-primary" href="https://deflock.org/report" rel="noopener noreferrer" target="_blank">Report a camera</a>
     </nav>
   </main>
 </body>
