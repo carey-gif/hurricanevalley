@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aware — You have the right to know</title>
+  <meta name="description" content="Aware alerts you when a mapped Flock or ALPR camera is nearby.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://hurricanevalley.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aware">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Aware — You have the right to know">
+  <meta property="og:description" content="Aware alerts you when a mapped Flock or ALPR camera is nearby.">
+  <meta property="og:url" content="https://hurricanevalley.com/">
+  <meta property="og:image" content="https://carey-gif.github.io/hurricanevalley/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AWARE, a glowing yellow dragon eye, and the line You have the right to know">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aware — You have the right to know">
+  <meta name="twitter:description" content="Aware alerts you when a mapped Flock or ALPR camera is nearby.">
+  <meta name="twitter:image" content="https://carey-gif.github.io/hurricanevalley/images/og-image.png">
+  <meta name="twitter:image:alt" content="AWARE, a glowing yellow dragon eye, and the line You have the right to know">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <style>
+    :root {
+      --bg: #000000;
+      --cream: #f8f5ee;
+      --muted: #c9c2b3;
+      --amber: #ffb000;
+      --amber-2: #ffc233;
+      --line: rgba(255, 176, 0, 0.28);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--cream); }
+    body {
+      min-height: 100dvh;
+      font-family: Orbitron, system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      min-height: 100dvh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 20px calc(28px + env(safe-area-inset-bottom));
+      padding-top: max(24px, env(safe-area-inset-top));
+      gap: 20px;
+    }
+
+    .hero {
+      width: min(100%, 560px);
+      max-height: min(72vh, 820px);
+      display: block;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .tagline {
+      margin: 0;
+      max-width: 36rem;
+      text-align: center;
+      font-weight: 500;
+      font-size: clamp(0.8rem, 2.4vw, 1.05rem);
+      letter-spacing: 0.14em;
+      line-height: 1.55;
+      color: var(--muted);
+      text-wrap: balance;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      width: min(100%, 720px);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 210px;
+      min-height: 52px;
+      padding: 14px 18px;
+      white-space: nowrap;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      color: var(--cream);
+      background: #120d00;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.3;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--amber);
+      box-shadow: 0 0 22px rgba(255, 176, 0, 0.22);
+      transform: translateY(-1px);
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--amber);
+      outline-offset: 3px;
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #1a0d00;
+    }
+
+    .btn-primary:hover {
+      background: var(--amber-2);
+      border-color: var(--amber-2);
+      box-shadow: 0 0 28px rgba(255, 176, 0, 0.35);
+    }
+
+    @media (max-width: 640px) {
+      .page { gap: 16px; padding-left: 16px; padding-right: 16px; }
+      .hero { max-height: min(58vh, 640px); }
+      .actions { flex-direction: column; }
+      .btn { flex: 1 1 auto; width: 100%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn, .btn:hover { transition: none; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <img
+      class="hero"
+      src="images/hero.png"
+      width="1250"
+      height="1500"
+      alt="AWARE, a glowing yellow dragon eye, and the line You have the right to know"
+    >
+    <p class="tagline">Know when a mapped Flock or ALPR camera is nearby.</p>
+    <nav class="actions" aria-label="Get Aware">
+      <a class="btn btn-primary" href="https://github.com/carey-gif/Aware/releases/download/apk-latest/aware-debug.apk">Get the Android app</a>
+      <a class="btn" href="https://carey-gif.github.io/Aware/">Open the web app</a>
+      <a class="btn" href="https://deflock.org/report" rel="noopener noreferrer" target="_blank">Report a camera</a>
+    </nav>
+  </main>
+</body>
+</html>
