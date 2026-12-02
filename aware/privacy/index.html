@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy Policy — Aware</title>
+  <meta name="description" content="Privacy policy for the Aware camera-proximity app from Hurricane Valley Holdings LLC.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://hurricanevalley.co/aware/privacy">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <style>
+    :root {
+      --bg: #000000;
+      --cream: #f8f5ee;
+      --muted: #c9c2b3;
+      --amber: #ffb000;
+      --line: rgba(255, 176, 0, 0.28);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--cream); }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      padding-top: max(48px, env(safe-area-inset-top));
+    }
+    .brand {
+      font-family: Orbitron, system-ui, sans-serif;
+      font-weight: 900;
+      font-size: 1.6rem;
+      letter-spacing: 0.22em;
+      margin: 0 0 8px;
+      color: #f8f5ee;
+      text-shadow: 0 0 8px rgba(239, 68, 68, 0.45);
+    }
+    h1 {
+      font-family: Orbitron, system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      margin: 0 0 6px;
+    }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 2rem; }
+    h2 {
+      font-family: Orbitron, system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      margin: 2rem 0 0.6rem;
+      color: var(--amber);
+    }
+    p, li { font-size: 1.02rem; color: var(--cream); }
+    p { margin: 0 0 1rem; }
+    ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+    li { margin: 0 0 0.45rem; }
+    a { color: var(--amber); }
+    a:hover { color: #ffc233; }
+    address { font-style: normal; margin: 0 0 1rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="brand">AWARE</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective December 2, 2026. Last updated December 2, 2026.</p>
+
+    <p>This policy describes how <strong>Hurricane Valley Holdings LLC</strong> (“we,” “us”) handles information in the Aware mobile application (the “App”). Aware alerts you when you are near a mapped Flock or other automatic license-plate reader (ALPR) camera. It is built so that your precise GPS position is processed on your device and is not sent to us.</p>
+
+    <h2>Who we are</h2>
+    <address>
+      Hurricane Valley Holdings LLC<br>
+      6055 Masters Club Dr<br>
+      Suwanee, GA 30024<br>
+      United States<br>
+      Email: <a href="mailto:Carey@hurricanevalley.co">Carey@hurricanevalley.co</a>
+    </address>
+
+    <h2>What the App does</h2>
+    <p>When you turn watching on, the App reads your device’s location, compares it on the device to a map of publicly mapped ALPR cameras, and can show an on-device alert (banner, sound, vibration, notification, and an on-screen “dragon eye”) if you come within a distance you choose. You can pause watching at any time.</p>
+
+    <h2>Information we do not collect</h2>
+    <p>We do not have user accounts. We do not operate an analytics, advertising, crash-reporting, or usage-tracking service in the App. We do not sell information. We do not show ads. We do not receive a copy of your GPS coordinates, your custom alarm sound, or your settings.</p>
+
+    <h2>Location, used on your device</h2>
+    <p>The App uses precise location (GPS and related sensors) for its core feature: measuring how far you are from mapped cameras and alerting you. Location is processed on the device. You can turn location off in the App or in your system settings, which stops watching.</p>
+    <p>On Android, if you keep watching on, the App can continue reading location while the screen is off or you are in another app by running a location <em>foreground service</em>. A persistent notification (“Aware is watching”) stays visible for as long as that service is running. The App does not request the separate Android “Allow all the time” background-location permission. Watching does not automatically resume after you restart the phone; you need to open the App again.</p>
+
+    <h2>Network requests (map and camera data)</h2>
+    <p>To show the map and to know where cameras are, the App downloads map tiles and camera-index tiles over the internet. Those requests go to third-party providers, not to Hurricane Valley Holdings LLC:</p>
+    <ul>
+      <li><strong>OpenFreeMap</strong> (and the map-tile infrastructure it uses), for the basemap.</li>
+      <li><strong>DeFlock</strong> (tiles.dontgetflocked.com), for the hourly camera index, which is built from OpenStreetMap data.</li>
+      <li>The <strong>MapLibre GL</strong> library, loaded from a public content-delivery host (unpkg.com), so the map can be drawn.</li>
+    </ul>
+    <p>Tile requests include map-tile coordinates for the area you are viewing or traveling through. That reveals an <strong>approximate</strong> area, not a street address, to those providers.</p>
+    <p>If the DeFlock camera tiles cannot be reached, the App may fall back to the public <strong>OpenStreetMap Overpass API</strong> (including independently operated mirrors such as overpass-api.de and other listed mirrors). That fallback query includes your coordinates in a radius search, which is more precise than a map tile. This is used only to fetch nearby camera records.</p>
+    <p>Those providers (and any content-delivery or hosting networks they use) may automatically receive technical data such as your IP address, date and time, and device or browser type, as almost any website does. We do not control how long they keep logs or how they use them. Please also read their own policies.</p>
+    <p>If you tap <strong>Report a Camera</strong> or open the DeFlock map, your device opens DeFlock’s website. What you do there is governed by DeFlock and, if you contribute edits, by OpenStreetMap—not by this policy.</p>
+
+    <h2>Information stored only on your device</h2>
+    <p>The App stores the following locally on your phone or tablet, not on our servers:</p>
+    <ul>
+      <li>Your settings (for example units, alert distance, sound choice, volume, and whether watching is on).</li>
+      <li>A short-lived cache of nearby camera locations, so the map and alerts still work if the network is slow.</li>
+      <li>An optional custom alarm sound, if you pick an audio file. That file is stored in the App’s private storage (IndexedDB) and is not uploaded.</li>
+    </ul>
+    <p>You can clear this information by clearing the App’s storage in system settings or by uninstalling the App. If Android Backup is enabled on your device, system backups may include some of this on-device data in your own backup account. We do not receive those backups.</p>
+
+    <h2>Notifications, sound, and the lock-screen display</h2>
+    <p>Alerts are created on the device. The App does not use a remote push-notification service, and we do not send you messages. Optional vibration, alarm sound, a keep-screen-on setting, and (on Android) a lock-screen “dragon eye” display use standard device permissions (notifications, vibration, and, if you allow it, full-screen notifications). A notifications library included in the Android App may also hold the permission to run after the device reboots, so scheduled local notifications can be restored; the App still will not start watching again until you open it.</p>
+
+    <h2>Children</h2>
+    <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>Because we do not receive your GPS position, settings, or files, we have no such personal data about you on our servers to retain or to delete. To remove on-device data, clear the App’s storage or uninstall it. To stop all location use, pause watching in the App or revoke the location permission in system settings.</p>
+
+    <h2>Security</h2>
+    <p>Network requests described above are made over HTTPS. No method of transmission or storage is completely secure. Please keep your device updated and review the App’s permissions in system settings.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy from time to time. The “Last updated” date at the top will change when we do. The current version will be posted at this page.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or the App can be sent to <a href="mailto:Carey@hurricanevalley.co">Carey@hurricanevalley.co</a>, or by mail to Hurricane Valley Holdings LLC, 6055 Masters Club Dr, Suwanee, GA 30024, United States.</p>
+  </main>
+</body>
+</html>
