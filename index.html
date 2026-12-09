@@ -1,169 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Aware — You have the right to know</title>
-  <meta name="description" content="Know when a mapped Flock or ALPR camera is nearby.">
-  <meta name="theme-color" content="#000000">
-  <meta name="color-scheme" content="dark">
-  <link rel="canonical" href="https://hurricanevalley.co/">
-
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Aware">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Aware — You have the right to know">
-  <meta property="og:description" content="Know when a mapped Flock or ALPR camera is nearby.">
-  <meta property="og:url" content="https://hurricanevalley.co/">
-  <meta property="og:image" content="https://carey-gif.github.io/hurricanevalley/images/og-image.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AWARE, a glowing yellow dragon eye, and the line You have the right to know">
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aware — You have the right to know">
-  <meta name="twitter:description" content="Know when a mapped Flock or ALPR camera is nearby.">
-  <meta name="twitter:image" content="https://carey-gif.github.io/hurricanevalley/images/og-image.png">
-  <meta name="twitter:image:alt" content="AWARE, a glowing yellow dragon eye, and the line You have the right to know">
-
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest">
-
-  <link rel="stylesheet" href="fonts/fonts.css">
-  <style>
-    :root {
-      --bg: #000000;
-      --cream: #f8f5ee;
-      --muted: #c9c2b3;
-      --amber: #ffb000;
-      --amber-2: #ffc233;
-      --line: rgba(255, 176, 0, 0.28);
-    }
-
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--cream); }
-    body {
-      min-height: 100dvh;
-      font-family: Orbitron, system-ui, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .page {
-      min-height: 100dvh;
-      min-height: 100svh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 20px calc(28px + env(safe-area-inset-bottom));
-      padding-top: max(24px, env(safe-area-inset-top));
-      gap: 20px;
-    }
-
-    .hero {
-      width: min(100%, 560px);
-      max-height: min(72vh, 820px);
-      display: block;
-      height: auto;
-      object-fit: contain;
-    }
-
-    .tagline {
-      margin: 0;
-      max-width: 36rem;
-      text-align: center;
-      font-weight: 500;
-      font-size: clamp(0.8rem, 2.4vw, 1.05rem);
-      letter-spacing: 0.14em;
-      line-height: 1.55;
-      color: var(--muted);
-      text-wrap: balance;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      width: min(100%, 720px);
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex: 0 1 auto;
-      min-width: min(100%, 280px);
-      min-height: 52px;
-      padding: 14px 28px;
-      white-space: nowrap;
-      border-radius: 12px;
-      border: 1px solid var(--line);
-      text-decoration: none;
-      color: var(--cream);
-      background: #120d00;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.78rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      text-align: center;
-      line-height: 1.3;
-      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-    }
-
-    .btn:hover {
-      border-color: var(--amber);
-      box-shadow: 0 0 22px rgba(255, 176, 0, 0.22);
-      transform: translateY(-1px);
-    }
-
-    .btn:focus-visible {
-      outline: 2px solid var(--amber);
-      outline-offset: 3px;
-    }
-
-    .btn-primary {
-      background: var(--amber);
-      border-color: var(--amber);
-      color: #1a0d00;
-    }
-
-    .btn-primary:hover {
-      background: var(--amber-2);
-      border-color: var(--amber-2);
-      box-shadow: 0 0 28px rgba(255, 176, 0, 0.35);
-    }
-
-    @media (max-width: 640px) {
-      .page { gap: 16px; padding-left: 16px; padding-right: 16px; }
-      .hero { max-height: min(58vh, 640px); }
-      .actions { flex-direction: column; align-items: center; }
-      .btn { width: min(100%, 360px); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .btn, .btn:hover { transition: none; transform: none; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hurricane Valley Holdings LLC | Software, Mobile Apps &amp; North Georgia Real Estate</title>
+<meta name="description" content="Hurricane Valley Holdings LLC is a Suwanee, Georgia holding company that develops software and mobile apps and pursues North Georgia real estate ventures.">
+<meta name="theme-color" content="#0f2a43">
+<link rel="canonical" href="https://hurricanevalley.co/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hurricane Valley Holdings LLC">
+<meta property="og:title" content="Hurricane Valley Holdings LLC | Software, Mobile Apps &amp; North Georgia Real Estate">
+<meta property="og:description" content="Hurricane Valley Holdings LLC is a Suwanee, Georgia holding company that develops software and mobile apps and pursues North Georgia real estate ventures.">
+<meta property="og:url" content="https://hurricanevalley.co/">
+<meta property="og:image" content="https://hurricanevalley.co/assets/logo.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <main class="page">
-    <img
-      class="hero"
-      src="images/hero.png"
-      width="1250"
-      height="1500"
-      alt="AWARE, a glowing yellow dragon eye, and the line You have the right to know"
-    >
-    <p class="tagline">Know when a mapped Flock or ALPR camera is nearby.</p>
-    <nav class="actions" aria-label="Report a camera">
-      <a class="btn btn-primary" href="https://deflock.org/report" rel="noopener noreferrer" target="_blank">Report a camera</a>
-    </nav>
-  </main>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/icon-48.png" width="36" height="36" alt=""><span>Hurricane Valley<br>Holdings LLC</span></a>
+<nav class="main" aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/services/">What we do</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Suwanee, Georgia</div>
+<h1>A Georgia holding company building software and real estate ventures.</h1>
+<p>Hurricane Valley Holdings LLC is a privately held, for-profit limited liability company. We develop software and mobile applications and hold and manage business interests tied to North Georgia real estate.</p>
+<a class="btn" href="/services/">What we do</a><a class="btn ghost" href="/contact/">Get in touch</a>
+</div></section>
+<section class="block"><div class="wrap">
+<h2>Who we are</h2>
+<p class="lead">Hurricane Valley Holdings LLC is a limited liability company based in Suwanee, Georgia, in the Atlanta metropolitan area. The company is led by its Principal, Carey Davis, who owns and manages it. Our work falls into two areas: building software, and ventures connected to the North Georgia real estate market.</p>
+<div class="grid">
+<div class="card"><span class="tag">Technology</span><h3>Software &amp; mobile apps</h3><p>We design, build and publish software, including mobile applications for Android and iOS, with a focus on clear purpose, simple design and responsible handling of user data.</p></div>
+<div class="card"><span class="tag">Real estate</span><h3>North Georgia real estate</h3><p>The company's Principal works in the North Georgia real estate market, and the company holds and pursues real estate&#8209;related ventures in the region.</p></div>
+<div class="card"><span class="tag">Holdings</span><h3>Business holdings</h3><p>As a holding company, Hurricane Valley Holdings LLC owns and manages its own business interests and projects under one roof.</p></div>
+</div></div></section>
+<section class="block alt"><div class="wrap two">
+<div><h2>How we work</h2>
+<p>We keep our operations small and deliberate. We build products we would use ourselves, explain plainly what they do, and publish a privacy policy for every app we release.</p>
+<p>We are transparent about who is behind the company: our legal name, address and contact details are published on this site.</p></div>
+<div><h2>Company at a glance</h2>
+<ul class="facts">
+<li><b>Legal name</b>Hurricane Valley Holdings LLC</li>
+<li><b>Entity type</b>Limited liability company (for-profit, privately held)</li>
+<li><b>Principal</b>Carey Davis</li>
+<li><b>Location</b>Suwanee, Georgia, USA</li>
+<li><b>Website</b>hurricanevalley.co</li></ul></div>
+</div></section>
+<section class="block"><div class="wrap">
+<h2>Contact us</h2>
+<p class="lead">Questions about the company, our apps or a possible collaboration? Email <a href="mailto:Carey@hurricanevalley.co">Carey@hurricanevalley.co</a> or call <a href="tel:+14708967579">+1 (470) 896-7579</a>. See our <a href="/contact/">contact page</a> for our business address.</p>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="cols">
+<div><h4>Hurricane Valley Holdings LLC</h4>
+<address>6055 Masters Club Dr<br>Suwanee, GA 30024<br>United States</address></div>
+<div><h4>Company</h4><ul>
+<li><a href="/about/">About</a></li><li><a href="/services/">What we do</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li></ul></div>
+<div><h4>Contact</h4><ul>
+<li><a href="mailto:Carey@hurricanevalley.co">Carey@hurricanevalley.co</a></li>
+<li><a href="tel:+14708967579">+1 (470) 896-7579</a></li></ul></div>
+</div>
+<div class="legal">&copy; 2026 Hurricane Valley Holdings LLC. All rights reserved. A Georgia-based limited liability company.</div>
+</div></footer>
 </body>
 </html>
