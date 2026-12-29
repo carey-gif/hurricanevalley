@@ -99,11 +99,12 @@
 
     .apps {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 22px 18px;
+      width: min(100%, 34rem);
+      margin: 0 auto;
+      align-items: start;
+      justify-items: stretch;
     }
 
     .app {
@@ -113,9 +114,17 @@
       text-align: center;
       text-decoration: none;
       color: inherit;
-      padding: 8px 10px 4px;
+      min-width: 0;
+      width: 100%;
+      padding: 8px 6px 4px;
       border-radius: 20px;
       -webkit-tap-highlight-color: transparent;
+    }
+
+    .app.aware {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: min(100%, 16rem);
     }
 
     .app:focus-visible {
@@ -167,9 +176,11 @@
 
     .app p {
       margin: 0;
-      max-width: 18rem;
+      max-width: 100%;
       color: var(--muted);
       font-size: 0.95rem;
+      overflow-wrap: break-word;
+      hyphens: manual;
     }
 
     footer {
@@ -207,29 +218,38 @@
     @media (max-width: 759px) {
       main {
         justify-content: flex-start;
-        padding: max(18px, env(safe-area-inset-top)) 16px 8px;
+        padding: max(16px, env(safe-area-inset-top)) 12px 8px;
       }
 
-      .intro { margin-bottom: 14px; }
+      .intro { margin-bottom: 12px; }
 
       .intro p { margin-top: 6px; font-size: 0.88rem; }
 
-      .apps { gap: 16px; }
+      .apps {
+        gap: 14px 10px;
+        width: 100%;
+      }
 
-      .app { padding: 2px 8px; }
+      .app { padding: 2px 4px; }
+
+      .app.aware { width: min(100%, 14rem); }
 
       .icon {
-        width: min(36vw, 140px);
-        height: min(36vw, 140px);
+        width: min(28vw, 112px);
+        height: min(28vw, 112px);
         border-radius: 26%;
       }
 
       .app h2 {
-        margin: 10px 0 4px;
-        font-size: 1rem;
+        margin: 8px 0 4px;
+        font-size: 0.92rem;
+        letter-spacing: 0.1em;
       }
 
-      .app p { font-size: 0.88rem; }
+      .app p {
+        font-size: 0.78rem;
+        line-height: 1.35;
+      }
 
       footer {
         padding-top: 10px;
@@ -242,19 +262,18 @@
         padding: 48px 32px 32px;
       }
 
-      .intro { margin-bottom: 42px; }
+      .intro { margin-bottom: 36px; }
 
       .intro h1 { letter-spacing: 0.16em; }
 
       .apps {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 28px 24px;
-        align-items: start;
+        gap: 26px 28px;
+        width: min(100%, 36rem);
       }
 
       .icon {
-        width: 176px;
-        height: 176px;
+        width: 168px;
+        height: 168px;
       }
 
       .app h2 { font-size: 1.22rem; }
